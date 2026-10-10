@@ -118,7 +118,75 @@
         }
     </style>
 </head>
-<body class="font-sans text-expedition-navy antialiased min-h-screen flex flex-col map-bg selection:bg-expedition-terracotta selection:text-white">
+<!-- ============================================================
+     CAPTAIN'S ANNOUNCEMENT BANNER
+     Paste this right after the closing </header> tag.
+     Uses your existing Tailwind "expedition" colors and fonts.
+     ============================================================ -->
+<section id="announcement" class="bg-expedition-navy text-expedition-sand border-b-4 border-expedition-gold">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid md:grid-cols-2 gap-6 md:gap-10 items-center">
+
+        <!-- Text side -->
+        <div>
+            <div class="flex items-center space-x-2 mb-3">
+                <span class="w-8 h-8 rounded-full bg-expedition-terracotta flex items-center justify-center">
+                    <i class="fa-solid fa-bullhorn text-xs text-white"></i>
+                </span>
+                <span class="font-mono text-xs tracking-widest uppercase text-expedition-gold">
+                    From the Flight Deck
+                </span>
+            </div>
+
+            <h2 class="font-serif font-bold text-2xl md:text-3xl leading-tight mb-3">
+                Attention, passengers!
+            </h2>
+
+            <p class="font-handwriting text-2xl text-expedition-kraft leading-snug">
+                This is your captain speaking. We have a very special announcement
+                to share. Please press play and enjoy the flight.
+            </p>
+
+            <p class="font-mono text-[11px] uppercase tracking-widest text-slate-400 mt-4">
+                <i class="fa-solid fa-plane mr-1.5 text-expedition-gold"></i>
+                Flight #BABY-2026 &bull; Cleared for takeoff
+            </p>
+        </div>
+
+        <!-- Video side -->
+        <div class="relative">
+            <div class="rounded-xl overflow-hidden border-4 border-expedition-sand shadow-2xl bg-black aspect-video">
+
+                <!-- OPTION A: your own video file (put announcement.mp4 next to index.html) -->
+                <video
+                    class="w-full h-full object-cover"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    poster="announcement-poster.jpg">
+                    <source src="announcement.mp4" type="video/mp4">
+                    Your browser doesn't support video playback.
+                </video>
+
+                <!-- OPTION B: YouTube instead (delete the <video> above, then uncomment this)
+                <iframe
+                    class="w-full h-full"
+                    src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                    title="Captain's announcement"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+                -->
+            </div>
+
+            <!-- Little passport-style stamp on the corner -->
+            <span class="passport-stamp absolute -top-3 -right-2 bg-white border-expedition-stampRed text-expedition-stampRed text-[10px] py-0.5 px-2 font-mono">
+                NOW BOARDING
+            </span>
+        </div>
+
+    </div>
+</section>
+    
+    <body class="font-sans text-expedition-navy antialiased min-h-screen flex flex-col map-bg selection:bg-expedition-terracotta selection:text-white">
 
    
 
