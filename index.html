@@ -6,23 +6,6 @@
     <title>Adventure Awaits | Baby Expedition Tracker</title>
     <meta name="description" content="Matthew &amp; Brenda are having a baby! Follow Flight #BABY-2027 — sonograms, predictions and our registry. Arriving April 2027.">
 
-    <!-- Browser tab / bookmark icon -->
-    <link rel="icon" type="image/png" href="favicon-512.png">
-    <link rel="apple-touch-icon" href="favicon-512.png">
-
-    <!-- Link preview card (texts, WhatsApp, Facebook, iMessage) -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://taylorbaby27.com/">
-    <meta property="og:title" content="Matthew &amp; Brenda are having a baby!">
-    <meta property="og:description" content="Flight #BABY-2027 — follow our expedition to parenthood. Arriving April 2027.">
-    <meta property="og:image" content="https://taylorbaby27.com/social-preview.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Matthew &amp; Brenda are having a baby!">
-    <meta name="twitter:description" content="Flight #BABY-2027 — follow our expedition to parenthood. Arriving April 2027.">
-    <meta name="twitter:image" content="https://taylorbaby27.com/social-preview.jpg">
-
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome Icons -->
@@ -75,351 +58,369 @@
         }
 
         .map-bg {
-            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.86 0 7-3.14 7-7s-3.14-7-7-7-7 3.14-7 7 3.14 7 7 7zm0 1c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-13c2.76 0 5 2.24 5 5s-2.24 5-5 5-5-2.24-5-5 2.24-5 5-5zm69 68c3.86 0 7-3.14 7-7s-3.14-7-7-7-7 3.14-7 7 3.14 7 7 7zm0 1c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-13c2.76 0 5 2.24 5 5s-2.24 5-5 5-5-2.24-5-5 2.24-5 5-5zM38 46c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 1c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-9c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z' fill='%201b2a4a' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.86 0 7-3.14 7-7s-3.14-7-7-7-7 3.14-7 7 3.14 7 7 7zm0 1c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-13c2.76 0 5 2.24 5 5s-2.24 5-5 5-5-2.24-5-5 2.24-5 5-5zm69 68c3.86 0 7-3.14 7-7s-3.14-7-7-7-7 3.14-7 7 3.14 7 7 7zm0 1c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm0-13c2.76 0 5 2.24 5 5s-2.24 5-5 5-5-2.24-5-5 2.24-5 5-5zM38 46c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 1c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-9c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z' fill='%231b2a4a' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
         }
 
-        .ticket-cutout-left, .ticket-cutout-right {
-            position: absolute;
-            top: 50%;
-            width: 24px;
-            height: 24px;
-            background-color: #F7F4EE;
-            border-radius: 50%;
-            transform: translateY(-50%);
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
         }
-        .ticket-cutout-left { left: -12px; }
-        .ticket-cutout-right { right: -12px; }
-
-        /* Passport Stamp Effect */
-        .passport-stamp {
-            display: inline-block;
-            padding: 8px 16px;
-            text-transform: uppercase;
-            font-weight: bold;
-            border-radius: 8px;
-            position: relative;
-            transform: rotate(-4deg);
-            box-shadow: 0 0 0 2px currentColor;
-            opacity: 0.9;
-            mask-image: radial-gradient(circle, rgba(0,0,0,1) 70%, rgba(0,0,0,0.6) 100%);
+        ::-webkit-scrollbar-track {
+            background: #EFEAE1;
         }
-
-        .polaroid-shadow {
-            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+        ::-webkit-scrollbar-thumb {
+            background: #1B2A4A;
+            border-radius: 4px;
         }
+    </style>
+</head>
+<body class="font-sans text-expedition-navy antialiased min-h-screen flex flex-col map-bg selection:bg-expedition-terracotta selection:text-white">
 
-        /* Dotted Flight Path */
-        .flight-path-line {
-            background-image: linear-gradient(to right, #1B2A4A 50%, rgba(255,255,255,0) 0%);
-            background-position: bottom;
-            background-size: 14px 2px;
-            background-repeat: repeat-x;
-        }
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-8 space-y-12">
 
-                        <!-- Illustration side: front-facing pilot teddy floating upward with an abundant bouquet of 40 blue balloons filling the upper-right corner -->
-                        <svg viewBox="0 0 470 430" class="relative w-full max-w-lg mx-auto overflow-visible" role="img" aria-label="A front-facing teddy bear in a blue pilot outfit floating in the sky with a massive bouquet of 40 blue balloons filling the upper right corner">
-                            <!-- Soft clouds framing the sky -->
-                            <g fill="#FFFFFF" opacity="0.95">
-                                <ellipse cx="56" cy="374" rx="58" ry="15"/><ellipse cx="36" cy="363" rx="25" ry="14"/><ellipse cx="76" cy="360" rx="30" ry="17"/>
-                                <ellipse cx="404" cy="392" rx="56" ry="14"/><ellipse cx="384" cy="382" rx="24" ry="13"/><ellipse cx="422" cy="380" rx="26" ry="14"/>
-                                <ellipse cx="58" cy="206" rx="44" ry="11"/><ellipse cx="44" cy="199" rx="19" ry="11"/><ellipse cx="72" cy="197" rx="22" ry="12"/>
+        <!-- SECTION 1: BOARDING PASS HERO HEADER -->
+        <section id="boarding-pass" class="scroll-mt-20">
+            <div class="text-center mb-6">
+                <span class="inline-block px-3 py-1 rounded-full bg-expedition-sagelight text-expedition-sage font-mono text-xs tracking-widest uppercase font-semibold mb-2">
+                    <i class="fa-solid fa-compass mr-1 animate-spin" style="animation-duration: 12s;"></i> Expedition Announcement
+                </span>
+                <h1 class="font-miltonian text-lg sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-normal text-expedition-navy tracking-wide leading-tight">
+                    Matthew &amp; Brenda are having a baby!
+                </h1>
+                <p class="font-handwriting text-2xl text-expedition-terracotta mt-2">Adventure awaits as our little co-pilot prepares for takeoff.</p>
+            </div>
+
+            <!-- ============ BABY SHOWER INVITE ============ -->
+            <div id="baby-shower" class="scroll-mt-20 mb-10 max-w-4xl mx-auto">
+                <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-expedition-sand via-white to-expedition-stampBlue/10 border-2 border-expedition-kraft shadow-xl">
+
+                    <!-- Soft background accents -->
+                    <div class="absolute -top-16 -left-16 w-56 h-56 rounded-full bg-expedition-gold/10 pointer-events-none"></div>
+                    <div class="absolute -bottom-20 right-1/3 w-64 h-64 rounded-full bg-expedition-kraft/20 pointer-events-none"></div>
+
+                    <!-- Sky background: soft clouds -->
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <g fill="#FFFFFF" opacity="0.9">
+                            <ellipse cx="90" cy="330" rx="90" ry="24"/><ellipse cx="60" cy="312" rx="40" ry="26"/><ellipse cx="120" cy="306" rx="46" ry="30"/>
+                            <ellipse cx="420" cy="372" rx="110" ry="26"/><ellipse cx="380" cy="352" rx="46" ry="28"/><ellipse cx="450" cy="348" rx="54" ry="32"/>
+                            <ellipse cx="330" cy="40" rx="60" ry="16"/><ellipse cx="312" cy="30" rx="26" ry="16"/><ellipse cx="348" cy="28" rx="28" ry="18"/>
+                        </g>
+                    </svg>
+
+                    <!-- Full-card overlay illustration: Giant 40-balloon blue canopy bleeding off top & right edges + floating pilot teddy bear -->
+                    <svg class="w-full md:absolute md:inset-0 md:h-full pointer-events-none order-first md:order-none" viewBox="0 0 840 420" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="A massive bouquet of 40 blue balloons filling the top and right edges of the card while a front-facing pilot teddy bear floats beneath them">
+                        <!-- Soft sky clouds behind bear -->
+                        <g fill="#FFFFFF" opacity="0.95">
+                            <ellipse cx="410" cy="382" rx="74" ry="18"/><ellipse cx="384" cy="368" rx="32" ry="18"/><ellipse cx="436" cy="364" rx="38" ry="21"/>
+                            <ellipse cx="760" cy="396" rx="68" ry="16"/><ellipse cx="738" cy="384" rx="28" ry="16"/><ellipse cx="782" cy="382" rx="32" ry="17"/>
+                        </g>
+
+                        <!-- Expedition stars & subtle sky dots -->
+                        <path d="M0,-12 L3.5,-4 L12,-3.7 L5.5,2.5 L7.5,11 L0,6.5 L-7.5,11 L-5.5,2.5 L-12,-3.7 L-3.5,-4Z" fill="#D4A359" transform="translate(462,258) scale(1.15)"/>
+                        <path d="M0,-12 L3.5,-4 L12,-3.7 L5.5,2.5 L7.5,11 L0,6.5 L-7.5,11 L-5.5,2.5 L-12,-3.7 L-3.5,-4Z" fill="#D4A359" transform="translate(796,296) scale(0.95)"/>
+                        <circle cx="364" cy="74" r="4.5" fill="#1F618D"/>
+                        <circle cx="382" cy="186" r="3.5" fill="#4A86B5"/>
+
+                        <!-- LAYER 1: DEEPEST BACKGROUND NAVY & SLATE BALLOONS (12 oversized balloons bleeding off top & right edges) -->
+                        <g stroke="#1B2A4A" stroke-width="3.2" stroke-linejoin="round">
+                            <!-- 1. Far left upper rim -->
+                            <ellipse cx="418" cy="64" rx="36" ry="46" fill="#1B2A4A" transform="rotate(-24 418 64)"/>
+                            <!-- 2. Far left lower rim -->
+                            <ellipse cx="412" cy="126" rx="35" ry="45" fill="#2C3E66" transform="rotate(-30 412 126)"/>
+                            <!-- 3. Upper-left crown (bleeds top) -->
+                            <ellipse cx="468" cy="18" rx="38" ry="48" fill="#1B2A4A" transform="rotate(-16 468 18)"/>
+                            <!-- 4. Top-left apex (bleeds top) -->
+                            <ellipse cx="526" cy="-4" rx="40" ry="50" fill="#2C3E66" transform="rotate(-8 526 -4)"/>
+                            <!-- 5. Top-center apex (bleeds top) -->
+                            <ellipse cx="590" cy="-10" rx="40" ry="50" fill="#1B2A4A" transform="rotate(2 590 -10)"/>
+                            <!-- 6. Top-right apex (bleeds top) -->
+                            <ellipse cx="656" cy="-6" rx="40" ry="50" fill="#2C3E66" transform="rotate(10 656 -6)"/>
+                            <!-- 7. Upper-right crown (bleeds top) -->
+                            <ellipse cx="722" cy="8" rx="40" ry="50" fill="#1B2A4A" transform="rotate(18 722 8)"/>
+                            <!-- 8. Far top-right corner (bleeds top & right) -->
+                            <ellipse cx="786" cy="28" rx="40" ry="50" fill="#2C3E66" transform="rotate(26 786 28)"/>
+                            <!-- 9. Extreme upper-right edge (bleeds right) -->
+                            <ellipse cx="836" cy="74" rx="39" ry="49" fill="#1B2A4A" transform="rotate(34 836 74)"/>
+                            <!-- 10. Far right mid edge (bleeds right) -->
+                            <ellipse cx="848" cy="136" rx="38" ry="48" fill="#2C3E66" transform="rotate(40 848 136)"/>
+                            <!-- 11. Far right lower edge (bleeds right) -->
+                            <ellipse cx="838" cy="196" rx="36" ry="46" fill="#1B2A4A" transform="rotate(46 838 196)"/>
+                            <!-- 12. Inner deep-navy filler -->
+                            <ellipse cx="624" cy="46" rx="38" ry="48" fill="#1B2A4A" transform="rotate(6 624 46)"/>
+                        </g>
+
+                        <!-- LAYER 2: MID-BACK STAMP BLUE & CERULEAN BALLOONS (11 large balloons) -->
+                        <g stroke="#1B2A4A" stroke-width="3.2" stroke-linejoin="round">
+                            <!-- 13. Left-mid stampBlue -->
+                            <ellipse cx="448" cy="96" rx="37" ry="47" fill="#1F618D" transform="rotate(-20 448 96)"/>
+                            <!-- 14. Left-lower stampBlue -->
+                            <ellipse cx="444" cy="158" rx="35" ry="44" fill="#2E74A6" transform="rotate(-26 444 158)"/>
+                            <!-- 15. Upper-left cerulean -->
+                            <ellipse cx="504" cy="46" rx="38" ry="48" fill="#2E74A6" transform="rotate(-12 504 46)"/>
+                            <!-- 16. Top-center stampBlue -->
+                            <ellipse cx="566" cy="24" rx="39" ry="49" fill="#1F618D" transform="rotate(-2 566 24)"/>
+                            <!-- 17. Top-right cerulean -->
+                            <ellipse cx="634" cy="22" rx="39" ry="49" fill="#2E74A6" transform="rotate(8 634 22)"/>
+                            <!-- 18. Upper-right stampBlue -->
+                            <ellipse cx="702" cy="36" rx="39" ry="49" fill="#1F618D" transform="rotate(16 702 36)"/>
+                            <!-- 19. Right-corner cerulean -->
+                            <ellipse cx="766" cy="64" rx="39" ry="49" fill="#2E74A6" transform="rotate(24 766 64)"/>
+                            <!-- 20. Right-edge stampBlue (bleeds right) -->
+                            <ellipse cx="814" cy="118" rx="38" ry="48" fill="#1F618D" transform="rotate(34 814 118)"/>
+                            <!-- 21. Lower-right cerulean (bleeds right) -->
+                            <ellipse cx="816" cy="178" rx="36" ry="46" fill="#2E74A6" transform="rotate(42 816 178)"/>
+                            <!-- 22. Center-back ocean blue -->
+                            <ellipse cx="598" cy="76" rx="38" ry="48" fill="#3B7EA1" transform="rotate(4 598 76)"/>
+                            <!-- 23. Right-mid ocean blue -->
+                            <ellipse cx="734" cy="110" rx="37" ry="47" fill="#3B7EA1" transform="rotate(22 734 110)"/>
+                        </g>
+
+                        <!-- BALLOON STRINGS (converging cleanly into the teddy bear's raised right paw at x=578, y=244) -->
+                        <g fill="none" stroke="#1B2A4A" stroke-width="1.6" stroke-linecap="round" opacity="0.82">
+                            <path d="M460,192 Q514,220 578,244"/>
+                            <path d="M484,218 Q528,232 578,244"/>
+                            <path d="M518,226 Q546,236 578,244"/>
+                            <path d="M558,224 Q568,234 578,244"/>
+                            <path d="M604,226 Q592,236 578,244"/>
+                            <path d="M652,232 Q616,240 578,244"/>
+                            <path d="M704,228 Q642,238 578,244"/>
+                            <path d="M758,218 Q670,234 578,244"/>
+                            <path d="M794,212 Q688,232 578,244"/>
+                            <path d="M538,184 Q556,214 578,244"/>
+                            <path d="M628,186 Q604,216 578,244"/>
+                            <path d="M684,188 Q632,218 578,244"/>
+                            <path d="M736,184 Q658,216 578,244"/>
+                            <path d="M582,168 Q580,206 578,244"/>
+                            <path d="M664,154 Q622,200 578,244"/>
+                        </g>
+
+                        <!-- LAYER 3: MID-FRONT SKY & CORNFLOWER BLUE BALLOONS (9 large balloons with knots) -->
+                        <g stroke="#1B2A4A" stroke-width="3.2" stroke-linejoin="round">
+                            <!-- 24. Mid-left sky blue -->
+                            <ellipse cx="482" cy="134" rx="36" ry="46" fill="#4A86B5" transform="rotate(-18 482 134)"/>
+                            <path d="M496,178 l-6,9 h12 z" fill="#4A86B5" transform="rotate(-18 496 178)"/>
+
+                            <!-- 25. Lower-left cornflower -->
+                            <ellipse cx="478" cy="182" rx="34" ry="43" fill="#5C97C4" transform="rotate(-22 478 182)"/>
+                            <path d="M494,222 l-6,8.5 h12 z" fill="#5C97C4" transform="rotate(-22 494 222)"/>
+
+                            <!-- 26. Upper-mid cornflower -->
+                            <ellipse cx="540" cy="92" rx="38" ry="48" fill="#5C97C4" transform="rotate(-8 540 92)"/>
+                            <path d="M547,139 l-6,9 h12 z" fill="#5C97C4" transform="rotate(-8 547 139)"/>
+
+                            <!-- 27. Center-upper sky blue -->
+                            <ellipse cx="606" cy="76" rx="39" ry="49" fill="#4A86B5" transform="rotate(4 606 76)"/>
+                            <path d="M603,125 l-6,9 h12 z" fill="#4A86B5" transform="rotate(4 603 125)"/>
+
+                            <!-- 28. Upper-right cornflower -->
+                            <ellipse cx="678" cy="84" rx="39" ry="49" fill="#5C97C4" transform="rotate(14 678 84)"/>
+                            <path d="M666,131 l-6,9 h12 z" fill="#5C97C4" transform="rotate(14 666 131)"/>
+
+                            <!-- 29. Right-mid sky blue -->
+                            <ellipse cx="748" cy="116" rx="38" ry="48" fill="#4A86B5" transform="rotate(24 748 116)"/>
+                            <path d="M729,160 l-6,9 h12 z" fill="#4A86B5" transform="rotate(24 729 160)"/>
+
+                            <!-- 30. Far lower-right cornflower -->
+                            <ellipse cx="792" cy="168" rx="36" ry="46" fill="#5C97C4" transform="rotate(34 792 168)"/>
+                            <path d="M766,206 l-6,9 h12 z" fill="#5C97C4" transform="rotate(34 766 206)"/>
+
+                            <!-- 31. Mid-center cornflower -->
+                            <ellipse cx="576" cy="134" rx="37" ry="47" fill="#5C97C4" transform="rotate(-2 576 134)"/>
+                            <path d="M578,181 l-6,9 h12 z" fill="#5C97C4" transform="rotate(-2 578 181)"/>
+
+                            <!-- 32. Mid-right sky blue -->
+                            <ellipse cx="654" cy="136" rx="37" ry="47" fill="#4A86B5" transform="rotate(10 654 136)"/>
+                            <path d="M646,182 l-6,9 h12 z" fill="#4A86B5" transform="rotate(10 646 182)"/>
+                        </g>
+
+                        <!-- LAYER 4: FOREGROUND HERO POWDER & BABY BLUE BALLOONS (8 large prominent balloons) -->
+                        <g stroke="#1B2A4A" stroke-width="3.4" stroke-linejoin="round">
+                            <!-- 33. Foreground left powder blue -->
+                            <ellipse cx="520" cy="166" rx="36" ry="46" fill="#73ABD6" transform="rotate(-14 520 166)"/>
+                            <path d="M531,211 l-6.5,9.5 h13 z" fill="#73ABD6" transform="rotate(-14 531 211)"/>
+
+                            <!-- 34. Foreground lower-left baby blue -->
+                            <ellipse cx="566" cy="182" rx="36" ry="46" fill="#8EC1E6" transform="rotate(-6 566 182)"/>
+                            <path d="M571,228 l-6.5,9.5 h13 z" fill="#8EC1E6" transform="rotate(-6 571 228)"/>
+
+                            <!-- 35. Foreground center focal baby blue -->
+                            <ellipse cx="622" cy="116" rx="37" ry="48" fill="#8EC1E6" transform="rotate(4 622 116)"/>
+                            <path d="M619,164 l-6.5,9.5 h13 z" fill="#8EC1E6" transform="rotate(4 619 164)"/>
+
+                            <!-- 36. Foreground center-lower powder blue -->
+                            <ellipse cx="626" cy="176" rx="36" ry="46" fill="#73ABD6" transform="rotate(6 626 176)"/>
+                            <path d="M621,222 l-6.5,9.5 h13 z" fill="#73ABD6" transform="rotate(6 621 222)"/>
+
+                            <!-- 37. Foreground right baby blue -->
+                            <ellipse cx="696" cy="168" rx="36" ry="46" fill="#8EC1E6" transform="rotate(16 696 168)"/>
+                            <path d="M683,212 l-6.5,9.5 h13 z" fill="#8EC1E6" transform="rotate(16 683 212)"/>
+
+                            <!-- 38. Foreground lower-center-right powder blue -->
+                            <ellipse cx="668" cy="202" rx="33" ry="42" fill="#5C97C4" transform="rotate(12 668 202)"/>
+                            <path d="M659,243 l-6,9 h12 z" fill="#5C97C4" transform="rotate(12 659 243)"/>
+
+                            <!-- 39. Foreground lower-right baby blue -->
+                            <ellipse cx="748" cy="192" rx="34" ry="44" fill="#73ABD6" transform="rotate(26 748 192)"/>
+                            <path d="M729,231 l-6,9 h12 z" fill="#73ABD6" transform="rotate(26 729 231)"/>
+
+                            <!-- 40. Lower-left front baby blue -->
+                            <ellipse cx="604" cy="206" rx="32" ry="41" fill="#8EC1E6" transform="rotate(-2 604 206)"/>
+                            <path d="M605,247 l-6,9 h12 z" fill="#8EC1E6" transform="rotate(-2 605 247)"/>
+                        </g>
+
+                        <!-- Glossy white specular highlights across the giant balloon bouquet -->
+                        <g fill="#FFFFFF" opacity="0.55">
+                            <ellipse cx="490" cy="30" rx="6.5" ry="12" transform="rotate(12 490 30)"/>
+                            <ellipse cx="552" cy="8" rx="7" ry="12.5" transform="rotate(18 552 8)"/>
+                            <ellipse cx="620" cy="6" rx="7" ry="12.5" transform="rotate(24 620 6)"/>
+                            <ellipse cx="688" cy="18" rx="7" ry="12.5" transform="rotate(32 688 18)"/>
+                            <ellipse cx="752" cy="46" rx="7" ry="12.5" transform="rotate(40 752 46)"/>
+                            <ellipse cx="802" cy="100" rx="6.5" ry="12" transform="rotate(46 802 100)"/>
+                            <ellipse cx="468" cy="116" rx="6.5" ry="12" transform="rotate(10 468 116)"/>
+                            <ellipse cx="526" cy="74" rx="7" ry="12.5" transform="rotate(16 526 74)"/>
+                            <ellipse cx="592" cy="58" rx="7" ry="12.5" transform="rotate(22 592 58)"/>
+                            <ellipse cx="664" cy="66" rx="7" ry="12.5" transform="rotate(30 664 66)"/>
+                            <ellipse cx="734" cy="98" rx="7" ry="12.5" transform="rotate(38 734 98)"/>
+                            <ellipse cx="608" cy="98" rx="7.5" ry="13" transform="rotate(22 608 98)"/>
+                            <ellipse cx="506" cy="148" rx="7" ry="12.5" transform="rotate(12 506 148)"/>
+                            <ellipse cx="552" cy="164" rx="7" ry="12.5" transform="rotate(16 552 164)"/>
+                            <ellipse cx="612" cy="158" rx="7" ry="12.5" transform="rotate(24 612 158)"/>
+                            <ellipse cx="682" cy="150" rx="7" ry="12.5" transform="rotate(32 682 150)"/>
+                            <ellipse cx="736" cy="174" rx="6.5" ry="12" transform="rotate(40 736 174)"/>
+                            <ellipse cx="592" cy="190" rx="6" ry="11" transform="rotate(18 592 190)"/>
+                            <ellipse cx="656" cy="186" rx="6" ry="11" transform="rotate(28 656 186)"/>
+                        </g>
+
+                        <!-- FRONT-FACING FLOATING PILOT TEDDY BEAR (positioned beneath the giant canopy in the lower-center/right) -->
+                        <g transform="translate(524, 316) rotate(-7) translate(-524, -316)">
+
+                            <!-- Flowing cream aviator scarf trailing to the right -->
+                            <path d="M550,286 Q612,268 650,306 Q612,296 572,314 Z" fill="#F7F4EE" stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round"/>
+                            <path d="M586,286 Q614,288 628,300" fill="none" stroke="#D4A359" stroke-width="3.8" stroke-linecap="round"/>
+
+                            <!-- Dangling floating legs & pilot boots -->
+                            <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
+                                <!-- Left leg dangling downward -->
+                                <rect x="490" y="366" width="28" height="32" rx="14" fill="#1F618D" transform="rotate(8 504 366)"/>
+                                <ellipse cx="500" cy="404" rx="18" ry="9.5" fill="#1B2A4A" transform="rotate(12 500 404)"/>
+
+                                <!-- Right leg kicked slightly out in mid-air -->
+                                <rect x="530" y="364" width="28" height="32" rx="14" fill="#1F618D" transform="rotate(-16 544 364)"/>
+                                <ellipse cx="552" cy="400" rx="18" ry="9.5" fill="#1B2A4A" transform="rotate(-18 552 400)"/>
                             </g>
 
-                            <!-- Stars & subtle expedition sparkles -->
-                            <path d="M0,-12 L3.5,-4 L12,-3.7 L5.5,2.5 L7.5,11 L0,6.5 L-7.5,11 L-5.5,2.5 L-12,-3.7 L-3.5,-4Z" fill="#D4A359" transform="translate(32,286) scale(1.05)"/>
-                            <path d="M0,-12 L3.5,-4 L12,-3.7 L5.5,2.5 L7.5,11 L0,6.5 L-7.5,11 L-5.5,2.5 L-12,-3.7 L-3.5,-4Z" fill="#D4A359" transform="translate(438,284) scale(0.95)"/>
-                            <circle cx="82" cy="76" r="3.5" fill="#1F618D"/>
-                            <circle cx="40" cy="144" r="3" fill="#4A86B5"/>
-                            <circle cx="448" cy="236" r="3" fill="#1F618D"/>
+                            <!-- Front-facing pilot jacket body -->
+                            <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
+                                <ellipse cx="524" cy="330" rx="44" ry="49" fill="#1F618D"/>
+                                <!-- Center gold zipper -->
+                                <path d="M524,296 V377" fill="none" stroke="#D4A359" stroke-width="3" stroke-dasharray="4 5"/>
+                                <!-- Pocket / brass buckle detail -->
+                                <rect x="536" y="316" width="20" height="8.5" rx="3" fill="#D4A359" stroke-width="2"/>
+                                <!-- Shoulder seam -->
+                                <path d="M494,306 Q524,297 554,306" fill="none" stroke="#2C3E66" stroke-width="2"/>
+                            </g>
+                            <!-- Gold aviator wing badge -->
+                            <path d="M499,322 l10,-4.5 l-2,5.5 l10,2 l-10,2.5 l2,5.5 z" fill="#D4A359" stroke="#1B2A4A" stroke-width="1.5" stroke-linejoin="round"/>
 
-                            <!-- LAYER 1: DEEPEST BACKGROUND NAVY & SLATE BALLOONS (11 balloons forming the outer canopy) -->
-                            <g stroke="#1B2A4A" stroke-width="2.4" stroke-linejoin="round">
-                                <!-- 1. Far upper-left rim -->
-                                <ellipse cx="122" cy="78" rx="23" ry="29" fill="#1B2A4A" transform="rotate(-28 122 78)"/>
-                                <!-- 2. Upper-left crown -->
-                                <ellipse cx="158" cy="44" rx="24" ry="31" fill="#2C3E66" transform="rotate(-20 158 44)"/>
-                                <!-- 3. Top-left apex -->
-                                <ellipse cx="204" cy="22" rx="25" ry="32" fill="#1B2A4A" transform="rotate(-10 204 22)"/>
-                                <!-- 4. Top-center apex -->
-                                <ellipse cx="254" cy="14" rx="26" ry="33" fill="#2C3E66" transform="rotate(0 254 14)"/>
-                                <!-- 5. Top-right apex -->
-                                <ellipse cx="306" cy="16" rx="26" ry="33" fill="#1B2A4A" transform="rotate(10 306 16)"/>
-                                <!-- 6. Far top-right corner -->
-                                <ellipse cx="358" cy="26" rx="26" ry="33" fill="#2C3E66" transform="rotate(20 358 26)"/>
-                                <!-- 7. Extreme upper-right corner -->
-                                <ellipse cx="406" cy="46" rx="26" ry="33" fill="#1B2A4A" transform="rotate(30 406 46)"/>
-                                <!-- 8. Far right upper-mid -->
-                                <ellipse cx="440" cy="84" rx="25" ry="32" fill="#2C3E66" transform="rotate(38 440 84)"/>
-                                <!-- 9. Far right mid -->
-                                <ellipse cx="452" cy="130" rx="24" ry="31" fill="#1B2A4A" transform="rotate(44 452 130)"/>
-                                <!-- 10. Far right lower rim -->
-                                <ellipse cx="442" cy="174" rx="23" ry="29" fill="#2C3E66" transform="rotate(48 442 174)"/>
-                                <!-- 11. Left outer mid -->
-                                <ellipse cx="116" cy="122" rx="22" ry="28" fill="#2C3E66" transform="rotate(-32 116 122)"/>
+                            <!-- Arms: Left arm reaching up toward gold star, Right arm raised holding the 40-balloon bundle -->
+                            <g fill="none" stroke-linecap="round">
+                                <!-- Left arm reaching toward the star -->
+                                <path d="M488,314 Q450,306 440,278" stroke="#1B2A4A" stroke-width="21"/>
+                                <path d="M488,314 Q450,306 440,278" stroke="#1F618D" stroke-width="15"/>
+
+                                <!-- Right arm reaching upward to hold the balloon strings -->
+                                <path d="M556,310 Q578,284 580,256" stroke="#1B2A4A" stroke-width="21"/>
+                                <path d="M556,310 Q578,284 580,256" stroke="#1F618D" stroke-width="15"/>
+                            </g>
+                            <g stroke="#1B2A4A" stroke-width="3">
+                                <!-- Left paw -->
+                                <circle cx="438" cy="269" r="11" fill="#C9996B"/>
+                                <!-- Right paw gripping balloon strings -->
+                                <circle cx="580" cy="246" r="11.5" fill="#C9996B"/>
                             </g>
 
-                            <!-- LAYER 2: MID-BACK STAMP BLUE & CERULEAN BALLOONS (11 balloons) -->
-                            <g stroke="#1B2A4A" stroke-width="2.5" stroke-linejoin="round">
-                                <!-- 12. Left-mid stampBlue -->
-                                <ellipse cx="144" cy="96" rx="24" ry="31" fill="#1F618D" transform="rotate(-22 144 96)"/>
-                                <!-- 13. Upper-left cerulean -->
-                                <ellipse cx="186" cy="60" rx="25" ry="32" fill="#2E74A6" transform="rotate(-14 186 60)"/>
-                                <!-- 14. Upper-center stampBlue -->
-                                <ellipse cx="234" cy="44" rx="26" ry="33" fill="#1F618D" transform="rotate(-4 234 44)"/>
-                                <!-- 15. Upper-right cerulean -->
-                                <ellipse cx="286" cy="42" rx="26" ry="33" fill="#2E74A6" transform="rotate(6 286 42)"/>
-                                <!-- 16. Right-crown stampBlue -->
-                                <ellipse cx="338" cy="52" rx="26" ry="33" fill="#1F618D" transform="rotate(16 338 52)"/>
-                                <!-- 17. Right-corner cerulean -->
-                                <ellipse cx="388" cy="72" rx="26" ry="33" fill="#2E74A6" transform="rotate(26 388 72)"/>
-                                <!-- 18. Right-edge stampBlue -->
-                                <ellipse cx="424" cy="112" rx="25" ry="32" fill="#1F618D" transform="rotate(35 424 112)"/>
-                                <!-- 19. Lower-right cerulean -->
-                                <ellipse cx="426" cy="158" rx="24" ry="31" fill="#2E74A6" transform="rotate(42 426 158)"/>
-                                <!-- 20. Lower-left stampBlue -->
-                                <ellipse cx="138" cy="142" rx="22" ry="28" fill="#1F618D" transform="rotate(-26 138 142)"/>
-                                <!-- 21. Center-back ocean blue -->
-                                <ellipse cx="262" cy="72" rx="26" ry="33" fill="#3B7EA1" transform="rotate(2 262 72)"/>
-                                <!-- 22. Right-mid ocean blue -->
-                                <ellipse cx="364" cy="104" rx="25" ry="32" fill="#3B7EA1" transform="rotate(22 364 104)"/>
+                            <!-- Cozy cream fleece collar -->
+                            <ellipse cx="524" cy="286" rx="35" ry="10.5" fill="#F7F4EE" stroke="#1B2A4A" stroke-width="3"/>
+
+                            <!-- Front-facing teddy head -->
+                            <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
+                                <!-- Left & right ears -->
+                                <circle cx="483" cy="216" r="14.5" fill="#B9855A"/>
+                                <circle cx="565" cy="216" r="14.5" fill="#B9855A"/>
+                                <circle cx="483" cy="216" r="6.8" fill="#E8C9A6" stroke="none"/>
+                                <circle cx="565" cy="216" r="6.8" fill="#E8C9A6" stroke="none"/>
+
+                                <!-- Round teddy face -->
+                                <circle cx="524" cy="244" r="44" fill="#C9996B"/>
+
+                                <!-- Cream snout/muzzle -->
+                                <ellipse cx="524" cy="263" rx="20" ry="14.5" fill="#F3E1C8"/>
+                                <!-- Button nose -->
+                                <ellipse cx="524" cy="255" rx="6.8" ry="4.8" fill="#1B2A4A"/>
+                                <!-- Happy smile -->
+                                <path d="M524,260 V267 M517,269 Q524,276 531,269" fill="none" stroke-linecap="round"/>
+
+                                <!-- Bright eyes & rosy cheeks -->
+                                <circle cx="508" cy="245" r="4.3" fill="#1B2A4A" stroke="none"/>
+                                <circle cx="540" cy="245" r="4.3" fill="#1B2A4A" stroke="none"/>
+                                <circle cx="493" cy="259" r="6.8" fill="#C86D51" stroke="none" opacity="0.35"/>
+                                <circle cx="555" cy="259" r="6.8" fill="#C86D51" stroke="none" opacity="0.35"/>
                             </g>
 
-                            <!-- BALLOON STRINGS (delicate bundle converging from the bouquet to bear's raised paw at x=228, y=236) -->
-                            <g fill="none" stroke="#1B2A4A" stroke-width="1.35" stroke-linecap="round" opacity="0.78">
-                                <path d="M128,104 Q168,170 228,236"/>
-                                <path d="M124,148 Q166,192 228,236"/>
-                                <path d="M152,126 Q184,182 228,236"/>
-                                <path d="M148,168 Q182,202 228,236"/>
-                                <path d="M174,158 Q198,198 228,236"/>
-                                <path d="M192,92 Q208,164 228,236"/>
-                                <path d="M210,128 Q218,182 228,236"/>
-                                <path d="M204,178 Q214,208 228,236"/>
-                                <path d="M236,76 Q232,156 228,236"/>
-                                <path d="M244,114 Q236,176 228,236"/>
-                                <path d="M244,164 Q236,200 228,236"/>
-                                <path d="M262,104 Q246,170 228,236"/>
-                                <path d="M276,144 Q252,190 228,236"/>
-                                <path d="M278,192 Q252,214 228,236"/>
-                                <path d="M286,74 Q258,156 228,236"/>
-                                <path d="M312,116 Q272,176 228,236"/>
-                                <path d="M312,168 Q270,202 228,236"/>
-                                <path d="M334,84 Q282,160 228,236"/>
-                                <path d="M348,136 Q288,186 228,236"/>
-                                <path d="M346,190 Q288,214 228,236"/>
-                                <path d="M380,104 Q306,170 228,236"/>
-                                <path d="M384,158 Q308,198 228,236"/>
-                                <path d="M382,204 Q306,222 228,236"/>
-                                <path d="M412,142 Q322,190 228,236"/>
-                                <path d="M412,186 Q322,212 228,236"/>
+                            <!-- Front-facing aviator cap & flight goggles -->
+                            <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
+                                <!-- Left & right ear flaps -->
+                                <path d="M479,238 Q476,267 489,274 L497,244 Z" fill="#2C3E66"/>
+                                <path d="M569,238 Q572,267 559,274 L551,244 Z" fill="#2C3E66"/>
+
+                                <!-- Blue leather aviator helmet -->
+                                <path d="M480,234 Q478,188 524,188 Q570,188 568,234 Q547,223 524,223 Q501,223 480,234 Z" fill="#1F618D"/>
+                                <!-- Gold goggle strap -->
+                                <path d="M482,225 Q524,208 566,225" fill="none" stroke="#D4A359" stroke-width="4.8" stroke-linecap="round"/>
+
+                                <!-- Brass goggles resting on forehead -->
+                                <circle cx="507" cy="215" r="10.5" fill="#D8C3A5"/>
+                                <circle cx="541" cy="215" r="10.5" fill="#D8C3A5"/>
+                                <circle cx="507" cy="215" r="5.8" fill="#1F618D" stroke="none" opacity="0.58"/>
+                                <circle cx="541" cy="215" r="5.8" fill="#1F618D" stroke="none" opacity="0.58"/>
+                                <path d="M518,215 H530" fill="none" stroke="#D4A359" stroke-width="3.8"/>
                             </g>
+                        </g>
+                    </svg>
 
-                            <!-- LAYER 3: MID-FRONT SKY & CORNFLOWER BLUE BALLOONS (10 balloons with knots) -->
-                            <g stroke="#1B2A4A" stroke-width="2.6" stroke-linejoin="round">
-                                <!-- 23. Mid-left sky blue -->
-                                <ellipse cx="168" cy="126" rx="24" ry="31" fill="#4A86B5" transform="rotate(-18 168 126)"/>
-                                <path d="M177,155 l-5,7.5 h10 z" fill="#4A86B5" transform="rotate(-18 177 155)"/>
+                    <div class="relative grid md:grid-cols-2 items-center gap-6 p-6 sm:p-10">
 
-                                <!-- 24. Upper-mid cornflower -->
-                                <ellipse cx="212" cy="94" rx="25" ry="32" fill="#5C97C4" transform="rotate(-8 212 94)"/>
-                                <path d="M216,125 l-5,7.5 h10 z" fill="#5C97C4" transform="rotate(-8 216 125)"/>
+                        <!-- Text side -->
+                        <div class="text-center md:text-left relative z-10">
+                            <p class="font-handwriting text-3xl text-expedition-navy leading-none">Celebrate with us</p>
+                            <h2 class="font-serif font-black text-5xl sm:text-6xl text-expedition-stampBlue leading-tight mt-1">Baby Shower</h2>
 
-                                <!-- 25. Center-upper sky blue -->
-                                <ellipse cx="264" cy="86" rx="26" ry="33" fill="#4A86B5" transform="rotate(4 264 86)"/>
-                                <path d="M262,118 l-5,7.5 h10 z" fill="#4A86B5" transform="rotate(4 262 118)"/>
+                            <p class="font-mono text-sm text-slate-600 mt-4 leading-relaxed">
+                                January 30th, 2027 | Kissimmee FL | Click RSVP for more details.
+                            </p>
 
-                                <!-- 26. Upper-right cornflower -->
-                                <ellipse cx="318" cy="88" rx="26" ry="33" fill="#5C97C4" transform="rotate(14 318 88)"/>
-                                <path d="M310,120 l-5,7.5 h10 z" fill="#5C97C4" transform="rotate(14 310 120)"/>
-
-                                <!-- 27. Right-mid sky blue -->
-                                <ellipse cx="372" cy="112" rx="25" ry="32" fill="#4A86B5" transform="rotate(24 372 112)"/>
-                                <path d="M359,141 l-5,7.5 h10 z" fill="#4A86B5" transform="rotate(24 359 141)"/>
-
-                                <!-- 28. Far lower-right cornflower -->
-                                <ellipse cx="404" cy="154" rx="24" ry="31" fill="#5C97C4" transform="rotate(34 404 154)"/>
-                                <path d="M387,179 l-5,7.5 h10 z" fill="#5C97C4" transform="rotate(34 387 179)"/>
-
-                                <!-- 29. Lower-left sky blue -->
-                                <ellipse cx="164" cy="164" rx="22" ry="28" fill="#5C97C4" transform="rotate(-22 164 164)"/>
-                                <path d="M174,190 l-5,7 h10 z" fill="#5C97C4" transform="rotate(-22 174 190)"/>
-
-                                <!-- 30. Mid-center cornflower -->
-                                <ellipse cx="242" cy="126" rx="25" ry="32" fill="#5C97C4" transform="rotate(-2 242 126)"/>
-                                <path d="M243,157 l-5,7.5 h10 z" fill="#5C97C4" transform="rotate(-2 243 157)"/>
-
-                                <!-- 31. Mid-right sky blue -->
-                                <ellipse cx="298" cy="126" rx="25" ry="32" fill="#4A86B5" transform="rotate(10 298 126)"/>
-                                <path d="M293,157 l-5,7.5 h10 z" fill="#4A86B5" transform="rotate(10 293 157)"/>
-
-                                <!-- 32. Right-lower sky blue -->
-                                <ellipse cx="352" cy="146" rx="24" ry="31" fill="#4A86B5" transform="rotate(22 352 146)"/>
-                                <path d="M341,174 l-5,7.5 h10 z" fill="#4A86B5" transform="rotate(22 341 174)"/>
-                            </g>
-
-                            <!-- LAYER 4: FOREGROUND HERO POWDER & BABY BLUE BALLOONS (8 balloons closest to viewer) -->
-                            <g stroke="#1B2A4A" stroke-width="2.8" stroke-linejoin="round">
-                                <!-- 33. Foreground left powder blue -->
-                                <ellipse cx="198" cy="154" rx="24" ry="31" fill="#73ABD6" transform="rotate(-14 198 154)"/>
-                                <path d="M205,184 l-5.5,8 h11 z" fill="#73ABD6" transform="rotate(-14 205 184)"/>
-
-                                <!-- 34. Foreground center-left baby blue -->
-                                <ellipse cx="238" cy="158" rx="25" ry="32" fill="#8EC1E6" transform="rotate(-4 238 158)"/>
-                                <path d="M240,189 l-5.5,8 h11 z" fill="#8EC1E6" transform="rotate(-4 240 189)"/>
-
-                                <!-- 35. Foreground center-right powder blue -->
-                                <ellipse cx="282" cy="154" rx="25" ry="32" fill="#73ABD6" transform="rotate(8 282 154)"/>
-                                <path d="M278,185 l-5.5,8 h11 z" fill="#73ABD6" transform="rotate(8 278 185)"/>
-
-                                <!-- 36. Foreground right baby blue -->
-                                <ellipse cx="326" cy="160" rx="24" ry="31" fill="#8EC1E6" transform="rotate(18 326 160)"/>
-                                <path d="M317,189 l-5.5,8 h11 z" fill="#8EC1E6" transform="rotate(18 317 189)"/>
-
-                                <!-- 37. Foreground far-right powder blue -->
-                                <ellipse cx="372" cy="180" rx="23" ry="29" fill="#73ABD6" transform="rotate(30 372 180)"/>
-                                <path d="M358,205 l-5,7.5 h10 z" fill="#73ABD6" transform="rotate(30 358 205)"/>
-
-                                <!-- 38. Lower-center front baby blue -->
-                                <ellipse cx="264" cy="184" rx="22" ry="28" fill="#8EC1E6" transform="rotate(4 264 184)"/>
-                                <path d="M262,211 l-5,7.5 h10 z" fill="#8EC1E6" transform="rotate(4 262 211)"/>
-
-                                <!-- 39. Lower-right front cornflower -->
-                                <ellipse cx="308" cy="188" rx="21" ry="27" fill="#5C97C4" transform="rotate(16 308 188)"/>
-                                <path d="M301,214 l-5,7 h10 z" fill="#5C97C4" transform="rotate(16 301 214)"/>
-
-                                <!-- 40. Upper-center focal baby blue -->
-                                <ellipse cx="276" cy="112" rx="24" ry="31" fill="#8EC1E6" transform="rotate(6 276 112)"/>
-                                <path d="M273,142 l-5,7.5 h10 z" fill="#8EC1E6" transform="rotate(6 273 142)"/>
-                            </g>
-
-                            <!-- Glossy white specular highlights across the 40-balloon bouquet -->
-                            <g fill="#FFFFFF" opacity="0.52">
-                                <ellipse cx="195" cy="12" rx="4.5" ry="8" transform="rotate(10 195 12)"/>
-                                <ellipse cx="245" cy="4" rx="5" ry="8.5" transform="rotate(16 245 4)"/>
-                                <ellipse cx="297" cy="6" rx="5" ry="8.5" transform="rotate(24 297 6)"/>
-                                <ellipse cx="349" cy="15" rx="5" ry="8.5" transform="rotate(32 349 15)"/>
-                                <ellipse cx="397" cy="34" rx="5" ry="8.5" transform="rotate(40 397 34)"/>
-                                <ellipse cx="177" cy="48" rx="4.5" ry="8" transform="rotate(10 177 48)"/>
-                                <ellipse cx="225" cy="33" rx="5" ry="8.5" transform="rotate(16 225 33)"/>
-                                <ellipse cx="277" cy="31" rx="5" ry="8.5" transform="rotate(24 277 31)"/>
-                                <ellipse cx="329" cy="40" rx="5" ry="8.5" transform="rotate(32 329 40)"/>
-                                <ellipse cx="379" cy="59" rx="5" ry="8.5" transform="rotate(40 379 59)"/>
-                                <ellipse cx="415" cy="99" rx="4.5" ry="8" transform="rotate(46 415 99)"/>
-                                <ellipse cx="159" cy="113" rx="4.5" ry="8" transform="rotate(8 159 113)"/>
-                                <ellipse cx="203" cy="82" rx="5" ry="8.5" transform="rotate(14 203 82)"/>
-                                <ellipse cx="255" cy="74" rx="5" ry="8.5" transform="rotate(22 255 74)"/>
-                                <ellipse cx="309" cy="76" rx="5" ry="8.5" transform="rotate(30 309 76)"/>
-                                <ellipse cx="363" cy="99" rx="5" ry="8.5" transform="rotate(38 363 99)"/>
-                                <ellipse cx="267" cy="100" rx="5" ry="8.5" transform="rotate(22 267 100)"/>
-                                <ellipse cx="189" cy="142" rx="5" ry="8.5" transform="rotate(10 189 142)"/>
-                                <ellipse cx="229" cy="145" rx="5.5" ry="9" transform="rotate(16 229 145)"/>
-                                <ellipse cx="273" cy="141" rx="5.5" ry="9" transform="rotate(24 273 141)"/>
-                                <ellipse cx="317" cy="147" rx="5" ry="8.5" transform="rotate(32 317 147)"/>
-                                <ellipse cx="364" cy="167" rx="4.5" ry="8" transform="rotate(42 364 167)"/>
-                                <ellipse cx="256" cy="172" rx="4.5" ry="7.5" transform="rotate(20 256 172)"/>
-                                <ellipse cx="300" cy="176" rx="4" ry="7" transform="rotate(28 300 176)"/>
-                            </g>
-
-                            <!-- FRONT-FACING FLOATING PILOT TEDDY BEAR (tilted gently as it drifts skyward) -->
-                            <g transform="translate(178, 306) rotate(-8) translate(-178, -306)">
-
-                                <!-- Flowing cream aviator scarf trailing in the breeze -->
-                                <path d="M204,276 Q266,258 304,296 Q266,286 226,304 Z" fill="#F7F4EE" stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round"/>
-                                <path d="M240,276 Q268,278 282,290" fill="none" stroke="#D4A359" stroke-width="3.8" stroke-linecap="round"/>
-
-                                <!-- Dangling floating legs & pilot boots -->
-                                <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
-                                    <!-- Left leg dangling downward -->
-                                    <rect x="144" y="356" width="28" height="32" rx="14" fill="#1F618D" transform="rotate(8 158 356)"/>
-                                    <ellipse cx="154" cy="394" rx="18" ry="9.5" fill="#1B2A4A" transform="rotate(12 154 394)"/>
-
-                                    <!-- Right leg kicked slightly out in mid-air -->
-                                    <rect x="184" y="354" width="28" height="32" rx="14" fill="#1F618D" transform="rotate(-16 198 354)"/>
-                                    <ellipse cx="206" cy="390" rx="18" ry="9.5" fill="#1B2A4A" transform="rotate(-18 206 390)"/>
-                                </g>
-
-                                <!-- Front-facing pilot jacket body -->
-                                <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
-                                    <ellipse cx="178" cy="320" rx="44" ry="49" fill="#1F618D"/>
-                                    <!-- Center gold zipper -->
-                                    <path d="M178,286 V367" fill="none" stroke="#D4A359" stroke-width="3" stroke-dasharray="4 5"/>
-                                    <!-- Pocket / brass buckle detail -->
-                                    <rect x="190" y="306" width="20" height="8.5" rx="3" fill="#D4A359" stroke-width="2"/>
-                                    <!-- Shoulder seam -->
-                                    <path d="M148,296 Q178,287 208,296" fill="none" stroke="#2C3E66" stroke-width="2"/>
-                                </g>
-                                <!-- Gold aviator wing badge -->
-                                <path d="M153,312 l10,-4.5 l-2,5.5 l10,2 l-10,2.5 l2,5.5 z" fill="#D4A359" stroke="#1B2A4A" stroke-width="1.5" stroke-linejoin="round"/>
-
-                                <!-- Arms: Left arm reaching straight out for balance, Right arm raised holding the 40-balloon bundle -->
-                                <g fill="none" stroke-linecap="round">
-                                    <!-- Left arm outstretched playfully -->
-                                    <path d="M142,304 Q104,296 94,268" stroke="#1B2A4A" stroke-width="21"/>
-                                    <path d="M142,304 Q104,296 94,268" stroke="#1F618D" stroke-width="15"/>
-
-                                    <!-- Right arm reaching upward to hold the balloons -->
-                                    <path d="M210,300 Q232,274 234,246" stroke="#1B2A4A" stroke-width="21"/>
-                                    <path d="M210,300 Q232,274 234,246" stroke="#1F618D" stroke-width="15"/>
-                                </g>
-                                <g stroke="#1B2A4A" stroke-width="3">
-                                    <!-- Left paw -->
-                                    <circle cx="92" cy="259" r="11" fill="#C9996B"/>
-                                    <!-- Right paw gripping balloon strings -->
-                                    <circle cx="234" cy="236" r="11.5" fill="#C9996B"/>
-                                </g>
-
-                                <!-- Cozy cream fleece collar -->
-                                <ellipse cx="178" cy="276" rx="35" ry="10.5" fill="#F7F4EE" stroke="#1B2A4A" stroke-width="3"/>
-
-                                <!-- Front-facing teddy head looking slightly upward toward the balloons -->
-                                <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
-                                    <!-- Left & right ears -->
-                                    <circle cx="137" cy="206" r="14.5" fill="#B9855A"/>
-                                    <circle cx="219" cy="206" r="14.5" fill="#B9855A"/>
-                                    <circle cx="137" cy="206" r="6.8" fill="#E8C9A6" stroke="none"/>
-                                    <circle cx="219" cy="206" r="6.8" fill="#E8C9A6" stroke="none"/>
-
-                                    <!-- Round teddy face -->
-                                    <circle cx="178" cy="234" r="44" fill="#C9996B"/>
-
-                                    <!-- Cream snout/muzzle -->
-                                    <ellipse cx="178" cy="253" rx="20" ry="14.5" fill="#F3E1C8"/>
-                                    <!-- Button nose -->
-                                    <ellipse cx="178" cy="245" rx="6.8" ry="4.8" fill="#1B2A4A"/>
-                                    <!-- Happy smile -->
-                                    <path d="M178,250 V257 M171,259 Q178,266 185,259" fill="none" stroke-linecap="round"/>
-
-                                    <!-- Bright eyes & rosy cheeks -->
-                                    <circle cx="162" cy="235" r="4.3" fill="#1B2A4A" stroke="none"/>
-                                    <circle cx="194" cy="235" r="4.3" fill="#1B2A4A" stroke="none"/>
-                                    <circle cx="147" cy="249" r="6.8" fill="#C86D51" stroke="none" opacity="0.35"/>
-                                    <circle cx="209" cy="249" r="6.8" fill="#C86D51" stroke="none" opacity="0.35"/>
-                                </g>
-
-                                <!-- Front-facing aviator cap & flight goggles -->
-                                <g stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round">
-                                    <!-- Left & right ear flaps -->
-                                    <path d="M133,228 Q130,257 143,264 L151,234 Z" fill="#2C3E66"/>
-                                    <path d="M223,228 Q226,257 213,264 L205,234 Z" fill="#2C3E66"/>
-
-                                    <!-- Blue leather aviator helmet -->
-                                    <path d="M134,224 Q132,178 178,178 Q224,178 222,224 Q201,213 178,213 Q155,213 134,224 Z" fill="#1F618D"/>
-                                    <!-- Gold goggle strap -->
-                                    <path d="M136,215 Q178,198 220,215" fill="none" stroke="#D4A359" stroke-width="4.8" stroke-linecap="round"/>
-
-                                    <!-- Brass goggles resting on forehead -->
-                                    <circle cx="161" cy="205" r="10.5" fill="#D8C3A5"/>
-                                    <circle cx="195" cy="205" r="10.5" fill="#D8C3A5"/>
-                                    <circle cx="161" cy="205" r="5.8" fill="#1F618D" stroke="none" opacity="0.58"/>
-                                    <circle cx="195" cy="205" r="5.8" fill="#1F618D" stroke="none" opacity="0.58"/>
-                                    <path d="M172,205 H184" fill="none" stroke="#D4A359" stroke-width="3.8"/>
-                                </g>
-                            </g>
-                        </svg>
+                            <div class="flex flex-row gap-3 mt-6 justify-center md:justify-start">
+                                <!-- TODO: replace # with your RSVP link (Google Form, Evite, Paperless Post, etc.) -->
+                                <a href="#"
+                                   class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-7 py-2.5 rounded-full bg-expedition-terracotta hover:bg-expedition-stampRed text-white font-mono font-bold text-xs tracking-widest uppercase shadow-md transition-colors">
+                                    <i class="fa-solid fa-envelope-open-text"></i> RSVP
+                                </a>
+                                <a href="https://www.amazon.com/baby-reg/brenda-taylor-matthew-taylor-april-2027-kissimmee/2SI4XAYIV92SX" target="_blank" rel="noopener noreferrer"
+                                   class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-7 py-2.5 rounded-full bg-expedition-navy hover:bg-expedition-navylight text-white border-2 border-expedition-gold font-mono font-bold text-xs tracking-widest uppercase shadow-md transition-colors">
+                                    <i class="fa-solid fa-gift"></i> Registry
+                                </a>
+                            </div>
+                        </div>
 
                     </div>
                 </div>
             </div>
         </section>
+
+    </main>
+
+</body>
+</html>
 
     <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-8 space-y-12">
 
