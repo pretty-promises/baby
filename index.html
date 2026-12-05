@@ -164,6 +164,124 @@
                     <div class="absolute -top-16 -left-16 w-56 h-56 rounded-full bg-expedition-gold/10 pointer-events-none"></div>
                     <div class="absolute -bottom-20 right-1/3 w-64 h-64 rounded-full bg-expedition-kraft/20 pointer-events-none"></div>
 
+                    <!-- World map background -->
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <g fill="#658354" opacity="0.16">
+                            <path d="M58,72 L118,48 L190,52 L232,78 L254,68 L278,92 L256,122 L232,136 L216,166 L196,188 L176,170 L150,152 L120,132 L88,110 Z"/>
+                            <path d="M296,34 L338,26 L352,48 L322,66 L300,58 Z"/>
+                            <path d="M214,204 L252,196 L288,216 L278,256 L258,300 L242,338 L226,300 L214,252 Z"/>
+                            <path d="M368,80 L420,64 L456,80 L446,106 L410,116 L384,106 Z"/>
+                            <path d="M386,126 L440,120 L476,146 L470,192 L450,236 L426,258 L406,216 L390,170 Z"/>
+                            <path d="M462,72 L540,50 L640,54 L712,80 L722,112 L692,136 L652,150 L616,188 L582,172 L546,150 L506,136 L470,116 Z"/>
+                            <path d="M642,236 L706,226 L732,256 L702,286 L652,282 Z"/>
+                        </g>
+                        <!-- dotted latitude/longitude hints -->
+                        <g fill="none" stroke="#D8C3A5" stroke-width="1.5" stroke-dasharray="2 8" opacity="0.7">
+                            <path d="M0,200 H800"/><path d="M0,100 H800"/><path d="M0,300 H800"/>
+                            <path d="M200,0 V400"/><path d="M400,0 V400"/><path d="M600,0 V400"/>
+                        </g>
+                    </svg>
+
+                    <div class="relative grid md:grid-cols-2 items-center gap-6 p-6 sm:p-10">
+
+                        <!-- Text side -->
+                        <div class="text-center md:text-left">
+                            <p class="font-handwriting text-3xl text-expedition-navy leading-none">Celebrate with us</p>
+                            <h2 class="font-serif font-black text-5xl sm:text-6xl text-expedition-stampBlue leading-tight mt-1">Baby Shower</h2>
+
+                            <p class="font-mono text-sm text-slate-600 mt-4 leading-relaxed">
+                                January 30th, 2027 | Kissimmee FL | Click RSVP for more details.
+                            </p>
+
+                            <div class="flex flex-row gap-3 mt-6 justify-center md:justify-start">
+                                <!-- TODO: replace # with your RSVP link (Google Form, Evite, Paperless Post, etc.) -->
+                                <a href="#"
+                                   class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-7 py-2.5 rounded-full bg-expedition-terracotta hover:bg-expedition-stampRed text-white font-mono font-bold text-xs tracking-widest uppercase shadow-md transition-colors">
+                                    <i class="fa-solid fa-envelope-open-text"></i> RSVP
+                                </a>
+                                <a href="https://www.amazon.com/baby-reg/brenda-taylor-matthew-taylor-april-2027-kissimmee/2SI4XAYIV92SX" target="_blank" rel="noopener noreferrer"
+                                   class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-7 py-2.5 rounded-full bg-expedition-navy hover:bg-expedition-navylight text-white border-2 border-expedition-gold font-mono font-bold text-xs tracking-widest uppercase shadow-md transition-colors">
+                                    <i class="fa-solid fa-gift"></i> Registry
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Illustration side: vintage plane over the map -->
+                        <svg viewBox="0 0 400 340" class="relative w-full max-w-sm mx-auto" role="img" aria-label="A vintage propeller plane flying over a world map">
+                            <!-- clouds -->
+                            <g fill="#FFFFFF" opacity="0.92">
+                                <ellipse cx="82" cy="262" rx="46" ry="14"/><ellipse cx="64" cy="252" rx="22" ry="14"/><ellipse cx="100" cy="248" rx="26" ry="16"/>
+                                <ellipse cx="330" cy="288" rx="40" ry="12"/><ellipse cx="314" cy="279" rx="18" ry="12"/><ellipse cx="344" cy="277" rx="20" ry="13"/>
+                                <ellipse cx="316" cy="50" rx="36" ry="11"/><ellipse cx="302" cy="43" rx="16" ry="10"/><ellipse cx="328" cy="42" rx="18" ry="11"/>
+                            </g>
+
+                            <!-- dotted flight trail -->
+                            <path d="M14,300 C60,300 90,262 70,236 C54,214 24,232 46,254 C70,278 130,222 96,170" fill="none" stroke="#1B2A4A" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+
+                            <!-- stars -->
+                            <path d="M0,-12 L3.5,-4 L12,-3.7 L5.5,2.5 L7.5,11 L0,6.5 L-7.5,11 L-5.5,2.5 L-12,-3.7 L-3.5,-4Z" fill="#D4A359" transform="translate(56,76) scale(1.2)"/>
+                            <path d="M0,-12 L3.5,-4 L12,-3.7 L5.5,2.5 L7.5,11 L0,6.5 L-7.5,11 L-5.5,2.5 L-12,-3.7 L-3.5,-4Z" fill="#D4A359" transform="translate(360,150) scale(0.9)"/>
+                            <circle cx="150" cy="40" r="3.5" fill="#C86D51"/>
+                            <circle cx="372" cy="226" r="3.5" fill="#1F618D"/>
+                            <circle cx="34" cy="160" r="3" fill="#1F618D"/>
+
+                            <!-- plane (tilted slightly upward) -->
+                            <g transform="rotate(-7 200 168)" stroke="#1B2A4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                                <!-- far wing -->
+                                <path d="M205,150 L180,102 Q210,92 245,104 L252,152 Z" fill="#E3EADF"/>
+                                <!-- tail fin + stabilizer -->
+                                <path d="M104,142 L92,98 L132,130 Z" fill="#658354"/>
+                                <ellipse cx="112" cy="156" rx="30" ry="9" fill="#E3EADF"/>
+                                <!-- fuselage -->
+                                <path d="M88,140 C132,120 252,124 304,150 C318,158 318,180 302,188 C252,208 140,196 88,152 Z" fill="#658354"/>
+                                <!-- gold stripe -->
+                                <path d="M122,162 C170,172 250,176 300,170" fill="none" stroke="#D4A359" stroke-width="7"/>
+                                <!-- windows -->
+                                <rect x="176" y="146" width="17" height="13" rx="4" fill="#F7F4EE"/>
+                                <rect x="202" y="148" width="17" height="13" rx="4" fill="#F7F4EE"/>
+                                <rect x="228" y="150" width="17" height="13" rx="4" fill="#F7F4EE"/>
+                                <path d="M262,150 Q282,150 290,162 L262,164 Z" fill="#1F618D"/>
+                                <!-- near wing -->
+                                <path d="M190,168 L134,226 Q176,238 236,196 L246,172 Z" fill="#E3EADF"/>
+                                <!-- landing gear -->
+                                <path d="M214,194 L208,218 M244,190 L246,216" fill="none"/>
+                                <circle cx="208" cy="224" r="9" fill="#1B2A4A"/>
+                                <circle cx="246" cy="222" r="9" fill="#1B2A4A"/>
+                                <circle cx="208" cy="224" r="3" fill="#D8C3A5" stroke="none"/>
+                                <circle cx="246" cy="222" r="3" fill="#D8C3A5" stroke="none"/>
+                                <!-- propeller -->
+                                <ellipse cx="320" cy="170" rx="7" ry="38" fill="#1B2A4A" opacity="0.85" stroke="none"/>
+                                <circle cx="316" cy="170" r="9" fill="#D4A359"/>
+                            </g>
+                        </svg>
+
+                    </div>
+                </div>
+            </div>
+
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-8 space-y-12">
+
+        
+        <!-- SECTION 1: BOARDING PASS HERO HEADER -->
+        <section id="boarding-pass" class="scroll-mt-20">
+            <div class="text-center mb-6">
+                <span class="inline-block px-3 py-1 rounded-full bg-expedition-sagelight text-expedition-sage font-mono text-xs tracking-widest uppercase font-semibold mb-2">
+                    <i class="fa-solid fa-compass mr-1 animate-spin" style="animation-duration: 12s;"></i> Expedition Announcement
+                </span>
+                <h1 class="font-miltonian text-sm sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-normal text-expedition-navy tracking-wide leading-tight whitespace-nowrap">
+                    Matthew & Brenda are having a baby!
+                </h1>
+                <p class="font-handwriting text-2xl text-expedition-terracotta mt-2">Adventure awaits as our little co-pilot prepares for takeoff.</p>
+            </div>
+
+            <!-- ============ BABY SHOWER INVITE (placeholder) ============ -->
+            <div id="baby-shower" class="scroll-mt-20 mb-10 max-w-4xl mx-auto">
+                <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-expedition-sand via-white to-expedition-parchment border-2 border-expedition-kraft shadow-xl">
+
+                    <!-- soft background shapes -->
+                    <div class="absolute -top-16 -left-16 w-56 h-56 rounded-full bg-expedition-gold/10 pointer-events-none"></div>
+                    <div class="absolute -bottom-20 right-1/3 w-64 h-64 rounded-full bg-expedition-kraft/20 pointer-events-none"></div>
+
                     <div class="relative grid md:grid-cols-2 items-center gap-6 p-6 sm:p-10">
 
                         <!-- Text side -->
